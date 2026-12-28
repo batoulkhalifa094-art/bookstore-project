@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - Online Library</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="brand">Online Library</a>
+
+    <nav class="main-nav">
+      <a href="#">Browse all books</a>
+      <a href="index.html#categories">Categories</a>
+    </nav>
+
+    <div class="linkes-4" >
+      <a href="login.html">Log in</a>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <form class="auth-form">
+      <h1>Create an account</h1>
+      <p class="auth-sub">Sign up to reserve books and track what you borrow.</p>
+
+      <label for="name">Full name</label>
+      <input type="text" id="name" placeholder="Your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="At least 5 characters" minlength="5" required>
+
+      <label for="confirm">Confirm password</label>
+      <input type="password" id="confirm" placeholder="Repeat your password" minlength="5" required>
+
+      <button type="submit" id="submit-btn" class="btn btn-full">Sign up</button>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Online Library</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="#">Books</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </footer>
+
+  <script src="js/signup.js"></script>
+</body>
+</html>

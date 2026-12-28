@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My cart - Online Library</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="brand">Online Library</a>
+
+    <nav class="main-nav">
+      <a href="#">Browse all books</a>
+      <a href="index.html#categories">Categories</a>
+    </nav>
+
+    <div id="linkes-2" class="linkes-2" style="display: none;">
+      <h2 id="name" style="display: inline; margin-right: 15px;">batoul</h2>
+      <a href="#" id="logout" class="logout btn-outline">Log out</a>
+    </div>
+    <div id="linkes-1" class="linkes-1"  >
+      <a href="login.html">Log in</a>
+      <a href="signup.html" class="btn-outline">Sign up</a>
+    </div>
+    
+  </header>
+
+  <main class="section cart-page">
+    <h1>My cart</h1>
+    <p class="cart-sub">Books you added to the cart. </p>
+
+    <div class="cart-layout">
+
+      <!-- Cart items -->
+      <ul class="cart-list" id="cart-list">
+
+        
+
+      </ul>
+
+      <!-- Summary -->
+      <aside class="cart-summary">
+        <h2>Summary</h2>
+        <p class="summary-row"><span>Books in cart</span> <strong id="book-count">0</strong>
+         <span>Total Price</span> <strong id="total-price">$0.00</strong></p>
+        <button class="btn btn-full">Confirm reservation</button>
+        <a href="index.html#featured" class="continue">Keep browsing</a>
+      </aside>
+
+    </div>
+
+    <!-- Shown when the cart has no books -->
+    <p class="cart-empty" hidden>Your cart is empty. <a href="#">Browse all books</a> to add some.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Online Library</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="index.html#featured">Books</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
